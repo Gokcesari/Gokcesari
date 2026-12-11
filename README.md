@@ -1,21 +1,25 @@
 # Hi there 👋, I'm Gökçe Sari!
 
-🎓 **Software Engineering Student** | 💻 **Tech Enthusiast** | 🚀 **Aspiring Developer**  
+💻 **Software Engineer** | 🌐 **Full-Stack .NET Developer** | 🚀 **Always Building & Learning**
 
-I am a **third-year Software Engineering student** at **Bahçeşehir University** with a **100% scholarship**. Passionate about **software development, problem-solving, and innovation**, I enjoy working on challenging projects that allow me to grow as a developer.  
+I am a **Software Engineering graduate** from **Bahçeşehir University** (graduated with a **100% scholarship**), specializing in **full-stack .NET development** while actively expanding into modern web technologies such as **JavaScript, Node.js, and Express**. I enjoy turning ideas into practical applications, solving real-world problems, and continuously improving my engineering craft.
 
-## 🔧 Technologies & Tools  
-- **Programming Languages:** Java, C#, Python, SQL, HTML, CSS, OOP  
-- **Frameworks & Tools:** .NET, Git, Docker  
+## 🔧 Technologies & Tools
+- **Languages:** C#, JavaScript (ES6+), SQL, HTML, CSS, Python, Java
+- **Frameworks & Backend:** .NET / ASP.NET Core, .NET MAUI, Node.js, Express.js, OOP
+- **Tools & Platforms:** Git, Docker, Visual Studio, VS Code
 
-## 💡 Projects  
-🔹 **Convert to PDF – Form Application**  
-📌 A C# Windows Forms application that converts TIFF, PNG, JPEG, and JPG files into PDF and saves them in the same folder.  
+## 💡 Featured Projects
+🔹 **SyllabusAI**
+📌 A software project designed to streamline academic syllabus workflows and structured learning support.
 
-🔹 **Searchable PDF – Form Application**  
-📌 A C# application using Tesseract OCR to convert TIFF, JPEG, PNG, and PDF files into searchable PDFs.  
+🔹 **Mobile Application with .NET MAUI**
+📌 A cross-platform mobile application built with .NET MAUI, using XAML for the UI and C# for backend logic, integrated with APIs for data synchronization.
 
-🔹 **Mobile Application with .NET MAUI**  
-📌 A cross-platform mobile app using .NET MAUI, with XAML for UI design and C# for backend logic, integrated with real-time APIs for data synchronization.  
+🔹 **Searchable PDF – Form Application**
+📌 A C# desktop application leveraging Tesseract OCR to convert image and PDF files (TIFF, JPEG, PNG, PDF) into searchable PDFs.
 
-🚀 Always eager to learn and build exciting projects! 😃  
+🔹 **Convert to PDF – Form Application**
+📌 A C# Windows Forms utility that converts TIFF, PNG, JPEG, and JPG files into PDF documents saved directly in the source folder.
+
+🚀 Open to full-time software engineering opportunities and excited to build impactful products!
